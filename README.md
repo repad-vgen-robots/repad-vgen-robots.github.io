@@ -14,7 +14,9 @@ Intellectual Moonshine (IMP AI Security Lab)
 
 ## Concept Video (コンセプトビデオ)
 
-[▶︎ Conceptual Video (AI生成素材を使ったコンセプトビデオ)](ImageVMovie.mp4)
+[![Conceptual Video](https://img.youtube.com/vi/ImmgoFf7o9Q/0.jpg)](https://youtu.be/ImmgoFf7o9Q)  
+*Conceptual Video constructed by AI Materials (AI生成素材を使ったコンセプトビデオ)*
+
 
 ---
 
